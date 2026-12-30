@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Temple Dash</string>
+    <string name="title_activity_main">Temple Dash</string>
+    <string name="package_name">com.siteliv.gametempledash</string>
+    <string name="custom_url_scheme">com.siteliv.gametempledash</string>
+</resources>

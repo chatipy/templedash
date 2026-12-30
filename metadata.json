@@ -1,0 +1,5 @@
+{
+  "name": "Temple Dash: AI Chronicles",
+  "description": "A high-performance 3D endless runner built with React and Three.js, featuring procedurally generated environments, swipe controls, and AI-powered daily missions.",
+  "requestFramePermissions": []
+}
